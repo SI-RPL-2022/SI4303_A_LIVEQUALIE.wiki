@@ -3,6 +3,7 @@
 ***
 
 ### About Livequalie
+<br><img width="450" alt="DescUsecaseFIXX" src="https://user-images.githubusercontent.com/92095441/159968324-e87607a5-11bc-41dd-be88-0065a760722b.png"><br>
 Aplikasi ✨LIVEQUALIE✨ merupakan aplikasi berbasis web yang berperan sebagai media pendukung yang mengangkat isu kesetaraan gender di Indonesia yang hadir dengan berbagai fitur untuk mendukung penyebaran informasi dan menjadi media yang bersahabat dengan para korban diskriminasi gender. Aplikasi ini dirancang untuk dapat membangkitkan kesadaran masyarakat akan isu-isu kesetaraan gender melalui fitur-fitur sebagai berikut: 
 * Laman-laman yang berisi pembahasan seputar kesetaraan gender, seperti artikel, sejarah, masalah, visualisasi data, glosarium, dan lainnya
 * Forum diskusi bagi para pengguna untuk bertukar pendapat dan keluhan seputar kesetaraan gender
