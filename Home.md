@@ -11,8 +11,8 @@ Aplikasi ✨LIVEQUALIE✨ merupakan aplikasi berbasis web yang berperan sebagai 
 * Permainan berbentuk kuis interaktif yang dapat menguji dan memacu wawasan pengguna terhadap kesetaraan gender
 
 ### Usecase Diagram
-<img width="500" alt="DescUsecaseFIXX" src="https://user-images.githubusercontent.com/92095441/159955894-fb4a6b4a-69c8-499f-85a2-3a935052d0b9.jpg">
-<img width="427" alt="DescUsecaseFIXX" src="https://user-images.githubusercontent.com/92095441/159955968-baa5ec9b-88ce-4bc7-9c47-ccadac7038d7.png">
+<img width="450" alt="DescUsecaseFIXX" src="https://user-images.githubusercontent.com/92095441/159955894-fb4a6b4a-69c8-499f-85a2-3a935052d0b9.jpg">
+<img width="450" alt="DescUsecaseFIXX" src="https://user-images.githubusercontent.com/92095441/159955968-baa5ec9b-88ce-4bc7-9c47-ccadac7038d7.png">
 
 ### Made by A-Team of SI4303
 * Ario Wisanggeni (1202190266)
